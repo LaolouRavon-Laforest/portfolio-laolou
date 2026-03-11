@@ -65,3 +65,28 @@ Vous pouvez me contacter via :
 1. Cloner le dépôt :  
 ```bash
 git clone https://github.com/ton-utilisateur/portfolio-laolou.git
+```
+2. Se déplacer dans le dossier du projet :
+```bash
+cd portfolio-laolou
+```
+3. Installer les dépendances :
+```bash
+npm install
+```
+4. Lancer le serveur de développement :
+```bash
+npm run dev
+```
+5. Lancer le serveur de développement :
+```
+http://localhost:3000/
+```
+
+Vous pouvez me contacter via :
+  - email: laolou.laforest-ravon@epitech.eu
+  - linkedin: www.linkedin.com/in/laolou-ravon-laforest-023213281
+
+Licence
+Ce projet est sous licence MIT. Voir le fichier LICENSE
+ pour plus de détails.
