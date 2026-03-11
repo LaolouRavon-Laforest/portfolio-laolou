@@ -29,7 +29,7 @@ const Menu = () => {
     <nav className="navbar">
       <h1 className="m-4 text-5xl font-extrabold text-gray-900 dark:text-white">
         <span className="text-transparent bg-clip-text bg-gradient-to-r to-emerald-600 from-sky-400">Portfolio de </span>
-        Laolou Ravon-Laforest
+        Laolou Ravon Laforest
       </h1>
       <div className="menuContainer">
         {[

@@ -10,7 +10,7 @@ const skillsData = [
   { name: "Haskell", stars: 4, image: "/haskell.png" },
   { name: "JavaScript", stars: 2, image: "/javascript.png" },
   { name: "x86-64 Assembly", stars: 2, image: "/assembly.png" },
-  { name: "Kotlin", stars: 1, image: "/logo_kotlin.webp" },
+  { name: "Kotlin", stars: 1, image: "/logo_koltin.webp" },
   { name: "Python", stars: 3, image: "/logo_python.webp" },
   { name: "Solidity", stars: 3, image: "/logo_solidity.svg" },
   { name: "TypeScript", stars: 4, image: "/logo_typescript.webp" },
