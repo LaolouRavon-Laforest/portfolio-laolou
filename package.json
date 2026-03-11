@@ -1,6 +1,6 @@
 {
-  "name": "portefolio_laolou_ravon-laforest",
-  "version": "0.1.0",
+  "name": "portfolio_laolou_ravon_laforest",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",

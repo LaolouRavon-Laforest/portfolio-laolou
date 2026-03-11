@@ -6,6 +6,7 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata = {
   title: "Laolou Ravon Laforest | Portfolio",
   description: "Portfolio de Laolou Ravon Laforest, étudiant en informatique à Epitech Lyon",
+  metadataBase: new URL("https://portfolio-laolou.vercel.app"),
   openGraph: {
     title: "Laolou Ravon Laforest | Portfolio",
     description: "Portfolio de Laolou Ravon Laforest, étudiant en informatique à Epitech Lyon",

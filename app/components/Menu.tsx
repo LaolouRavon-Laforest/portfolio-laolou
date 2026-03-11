@@ -27,10 +27,13 @@ const Menu = () => {
   }, []);
   return (
     <nav className="navbar">
-      <h1 className="m-4 text-5xl font-extrabold text-gray-900 dark:text-white">
-        <span className="text-transparent bg-clip-text bg-gradient-to-r to-emerald-600 from-sky-400">Portfolio de </span>
+      <a
+        href="/"
+        className={`menuButton navbar-title ${activeSection === "welcome" ? "font-semibold text-white" : "text-stone-700 dark:text-slate-50"}`}
+        onClick={() => setActiveSection("welcome")}
+      >
         Laolou Ravon Laforest
-      </h1>
+      </a>
       <div className="menuContainer">
         {[
           { id: "welcome", label: "Accueil" },
