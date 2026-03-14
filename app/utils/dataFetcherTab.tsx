@@ -13,7 +13,7 @@ export function DataFetcherTab<T>({ url, children }: DataFetcherTabProps<T>) {
 
   if (loading) return <Spinner />;
 
-  if (error) return <p className="data-error">Erreur : {error}</p>;
+  if (error) return <p className="data-error">{error}</p>;
 
   if (!data) return null;
 

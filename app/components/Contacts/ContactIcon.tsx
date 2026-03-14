@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { ContactItem } from "@/types/contact";
 
 const ContactIcon = ({ contact }: { contact: ContactItem }) => (
@@ -9,7 +8,7 @@ const ContactIcon = ({ contact }: { contact: ContactItem }) => (
     rel="noopener noreferrer"
   >
     <div className="contact-icon">
-      <Image
+      <img
         src={contact.icon}
         alt={contact.type}
         width={60}

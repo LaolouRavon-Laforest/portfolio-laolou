@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useState } from "react";
 import MenuButton from "./MenuButton";
 import { getActiveSection } from "@/utils/scroll";

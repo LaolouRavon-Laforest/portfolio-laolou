@@ -1,6 +1,12 @@
 export type ProjectItem = {
-    name: string;
-    description: string;
-    image: string;
-    github?: string;
+  id: string;
+  name: string;
+  description: string;
+  image: string;
+  github?: string;
+};
+
+export type ProjectsData = {
+  githubIcon: string;
+  projects: ProjectItem[];
 };

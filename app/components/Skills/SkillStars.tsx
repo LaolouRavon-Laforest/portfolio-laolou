@@ -3,7 +3,7 @@ type SkillStarsProps = {
   maxStars?: number;
 };
 
-const SkillStars = ({ stars, maxStars = 3 }: SkillStarsProps) => (
+const SkillStars = ({ stars, maxStars = 5 }: SkillStarsProps) => (
   <div className="skill-stars">
     {Array.from({ length: maxStars }, (_, i) => (
       <span key={i} className={i < stars ? "filled" : "empty"}>

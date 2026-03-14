@@ -12,8 +12,11 @@ const Skills = () => {
       <DataFetcherTab<SkillItem> url="/api/content/skills">
         {(skills) => (
           <div className="skills-grid">
-            {skills.map((skill, i) => (
-              <SkillCard key={i} skill={skill} />
+            {skills.map((skill) => (
+              <SkillCard
+                key={skill.id}
+                skill={skill}
+              />
             ))}
           </div>
         )}

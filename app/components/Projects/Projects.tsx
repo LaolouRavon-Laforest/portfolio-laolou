@@ -1,24 +1,23 @@
 "use client";
 
-import { ProjectItem } from "@/types/projects";
-import { useFetch } from "@/utils/useFetch";
-import Spinner from "@/components/ui/Spinner";
+import { ProjectsData } from "@/types/projects";
 import ProjectCard from "./ProjectCard";
+import { DataFetcherObj } from "@/utils/dataFetcherObj";
 
 const Projects = () => {
-  const { data: projects, loading, error } = useFetch<ProjectItem[]>("/api/content/projects");
-
-  if (loading) return <Spinner />;
-
-  if (error) return <p className="projects-error">Erreur : {error}</p>;
-
-  if (!projects) return null;
-
   return (
     <div className="projects">
-      {projects.map((project, idx) => (
-        <ProjectCard key={idx} project={project} />
-      ))}
+      <DataFetcherObj<ProjectsData> url="/api/content/projects">
+        {(data) =>
+          data.projects.map((project) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              githubIcon={data.githubIcon}
+            />
+          ))
+        }
+      </DataFetcherObj>
     </div>
   );
 };
