@@ -1,10 +1,10 @@
-import Menu from './components/Menu';
-import Welcome from './components/Welcome';
-import About from './components/About';
-import Projects from './components/Projects';
-import Skills from './components/Skills';
-import Hobbies from './components/Hobbies';
-import Contact from './components/Contact';
+import Menu from './components/Menu/Menu';
+import Welcome from './components/Welcome/Welcome';
+import About from './components/About/About';
+import Projects from './components/Projects/Projects';
+import Skills from './components/Skills/Skills';
+import Hobbies from './components/Hobbies/Hobbies';
+import Contact from './components/Contacts/Contact';
 
 export default function Home() {
   return (
