@@ -4,6 +4,7 @@ export type ProjectItem = {
   description: string;
   image: string;
   github?: string;
+  technologie?: [string];
 };
 
 export type ProjectsData = {

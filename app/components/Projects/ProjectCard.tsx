@@ -1,20 +1,32 @@
 import Image from "next/image";
 import { ProjectItem } from "@/types/projects";
+import ProjectButton from "./ProjectButton";
+import ProjectTech from "./ProjectTech";
 
 const ProjectCard = ({ project, githubIcon }: { project: ProjectItem, githubIcon: string }) => (
-    <div className="project-item">
-        <Image src={project.image} alt={project.name} width={300} height={200} className="project-image" />
-        <div className="project-info">
+    <div className="project-card">
+        <Image
+            src={project.image}
+            alt={project.name}
+            width={300}
+            height={200}
+            className="project-image"
+        />
+
+        <div className="project-content">
             <h3>{project.name}</h3>
-            <p>{project.description}</p>
-        </div>
-        {project.github && (
-            <div className="project-github">
-                <a href={project.github} target="_blank" rel="noopener noreferrer">
-                    <Image src={githubIcon} alt="GitHub" width={30} height={30} />
-                </a>
+
+            <div className="project-info">
+                <p>{project.description}</p>
+
+                {project.github && (
+                    <ProjectButton project={project} githubIcon={githubIcon} />
+                )}
             </div>
-        )}
+            {project.technologie && (
+                <ProjectTech technologies={project.technologie} />
+            )}
+        </div>
     </div>
 );
 

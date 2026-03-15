@@ -1,4 +1,16 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# portfolio-laolou
+
+This is my personal portfolio website, built with Next.js and TypeScript.
+It serves as an interactive showcase of my projects, skills, and experiences.
+
+The site fetches its content dynamically from a dedicated content repository: [portfolio-content](https://github.com/LaolouRavon-Laforest/portfolio-content), which acts as a "database" storing all projects, images, and data displayed on the website.
+
+# Features
+
+- Dynamic portfolio using a content repository as a database
+- Responsive design for desktop and mobile
+- Project cards with descriptions, technologies, and GitHub links
+- Interactive components for skills, hobbies, and contact
 
 ## Getting Started
 
